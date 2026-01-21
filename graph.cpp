@@ -145,7 +145,7 @@ void GardenGraphGenerator::genConnect() {
         }
     }
     
-    // Ensure all nodes are connected to the main graph
+    // Check: node connections
     for (int i = 0; i < roomCount; i++) {
         if (!visited[i]) {
             std::vector<int> visitedNodes;
@@ -197,7 +197,7 @@ void GardenGraphGenerator::addRandomLoops() {
 
 void GardenGraphGenerator::printGraph() const {
 
-    std::cout << "\nGARDEN LAYOUT (BFS Generation)\n";
+    std::cout << "\nGARDEN LAYOUT\n";
 
     std::cout << "Parameters: " << roomCount << " rooms, branching " << branchingFactor 
             << ", loops " << loopChance << "\n";

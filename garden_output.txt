@@ -1,0 +1,144 @@
+GARDEN GRAPH GENERATOR (BFS) - OUTPUT
+
+GARDEN LAYOUT (BFS Generation)
+Total rooms: 4
+Start: [0] GardenPath_0 (Pathway)
+Goal: [3] Pond_3 (Pond)
+
+NODES AND CONNECTIONS:
+[0] GardenPath_0 (Pathway)
+  Connections: -> [1] MainPath_1 (weight: 2) -> [2] GardenPath_2 (weight: 1) -> [3] Pond_3 (weight: 2) 
+[1] MainPath_1 (Pathway)
+  Connections: -> [0] GardenPath_0 (weight: 2) -> [2] GardenPath_2 (weight: 1) -> [3] Pond_3 (weight: 3) 
+[2] GardenPath_2 (Pathway)
+  Connections: -> [0] GardenPath_0 (weight: 1) -> [1] MainPath_1 (weight: 1) -> [3] Pond_3 (weight: 3) 
+[3] Pond_3 (Pond)
+  Connections: -> [0] GardenPath_0 (weight: 2) -> [1] MainPath_1 (weight: 3) -> [2] GardenPath_2 (weight: 3) 
+
+GRAPH METRICS:
+Total nodes: 4
+Total edges: 6
+Average degree: 3
+Total weight: 24
+Average weight: 4
+========================================
+GARDEN LAYOUT (BFS Generation)
+Total rooms: 5
+Start: [0] HummingbirdStation_0 (BirdFeeder)
+Goal: [4] HiddenPath_4 (Pathway)
+
+NODES AND CONNECTIONS:
+[0] HummingbirdStation_0 (BirdFeeder)
+  Connections: -> [1] Statue_1 (weight: 5) -> [2] MainPath_2 (weight: 4) -> [3] HerbGarden_3 (weight: 2) -> [4] HiddenPath_4 (weight: 3) 
+[1] Statue_1 (Statue)
+  Connections: -> [0] HummingbirdStation_0 (weight: 5) -> [2] MainPath_2 (weight: 2) -> [3] HerbGarden_3 (weight: 3) -> [4] HiddenPath_4 (weight: 1) 
+[2] MainPath_2 (Pathway)
+  Connections: -> [0] HummingbirdStation_0 (weight: 4) -> [1] Statue_1 (weight: 2) -> [3] HerbGarden_3 (weight: 4) -> [4] HiddenPath_4 (weight: 1) 
+[3] HerbGarden_3 (HerbGarden)
+  Connections: -> [0] HummingbirdStation_0 (weight: 2) -> [1] Statue_1 (weight: 3) -> [2] MainPath_2 (weight: 4) -> [4] HiddenPath_4 (weight: 3) 
+[4] HiddenPath_4 (Pathway)
+  Connections: -> [0] HummingbirdStation_0 (weight: 3) -> [1] Statue_1 (weight: 1) -> [2] MainPath_2 (weight: 1) -> [3] HerbGarden_3 (weight: 3) 
+
+GRAPH METRICS:
+Total nodes: 5
+Total edges: 10
+Average degree: 4
+Total weight: 56
+Average weight: 5.6
+========================================
+GARDEN LAYOUT (BFS Generation)
+Total rooms: 7
+Start: [0] StarFountain_0 (Fountain)
+Goal: [6] SquirrelFeeder_6 (BirdFeeder)
+
+NODES AND CONNECTIONS:
+[0] StarFountain_0 (Fountain)
+  Connections: -> [2] GardenPath_2 (weight: 2) -> [3] Bench_3 (weight: 1) -> [4] SunFountain_4 (weight: 1) -> [5] MainPath_5 (weight: 1) -> [6] SquirrelFeeder_6 (weight: 3) 
+[1] HerbGarden_1 (HerbGarden)
+  Connections: -> [2] GardenPath_2 (weight: 1) -> [3] Bench_3 (weight: 5) -> [4] SunFountain_4 (weight: 1) -> [5] MainPath_5 (weight: 1) -> [6] SquirrelFeeder_6 (weight: 3) 
+[2] GardenPath_2 (Pathway)
+  Connections: -> [0] StarFountain_0 (weight: 2) -> [1] HerbGarden_1 (weight: 1) -> [3] Bench_3 (weight: 4) -> [5] MainPath_5 (weight: 5) -> [6] SquirrelFeeder_6 (weight: 4) 
+[3] Bench_3 (Bench)
+  Connections: -> [0] StarFountain_0 (weight: 1) -> [1] HerbGarden_1 (weight: 5) -> [2] GardenPath_2 (weight: 4) -> [4] SunFountain_4 (weight: 3) -> [5] MainPath_5 (weight: 5) -> [6] SquirrelFeeder_6 (weight: 4) 
+[4] SunFountain_4 (Fountain)
+  Connections: -> [0] StarFountain_0 (weight: 1) -> [1] HerbGarden_1 (weight: 1) -> [3] Bench_3 (weight: 3) -> [5] MainPath_5 (weight: 1) -> [6] SquirrelFeeder_6 (weight: 4) 
+[5] MainPath_5 (Pathway)
+  Connections: -> [0] StarFountain_0 (weight: 1) -> [1] HerbGarden_1 (weight: 1) -> [2] GardenPath_2 (weight: 5) -> [3] Bench_3 (weight: 5) -> [4] SunFountain_4 (weight: 1) -> [6] SquirrelFeeder_6 (weight: 5) 
+[6] SquirrelFeeder_6 (BirdFeeder)
+  Connections: -> [0] StarFountain_0 (weight: 3) -> [1] HerbGarden_1 (weight: 3) -> [2] GardenPath_2 (weight: 4) -> [3] Bench_3 (weight: 4) -> [4] SunFountain_4 (weight: 4) -> [5] MainPath_5 (weight: 5) 
+
+GRAPH METRICS:
+Total nodes: 7
+Total edges: 19
+Average degree: 5.42857
+Total weight: 108
+Average weight: 5.68421
+========================================
+GARDEN LAYOUT (BFS Generation)
+Total rooms: 8
+Start: [0] FlowerBed_0 (FlowerBed)
+Goal: [7] HerbGarden_7 (HerbGarden)
+
+NODES AND CONNECTIONS:
+[0] FlowerBed_0 (FlowerBed)
+  Connections: -> [1] HiddenPath_1 (weight: 3) -> [2] StarFountain_2 (weight: 3) -> [5] Pond_5 (weight: 3) -> [6] FlowerBed_6 (weight: 1) 
+[1] HiddenPath_1 (Pathway)
+  Connections: -> [0] FlowerBed_0 (weight: 3) -> [4] GardenPath_4 (weight: 2) 
+[2] StarFountain_2 (Fountain)
+  Connections: -> [0] FlowerBed_0 (weight: 3) 
+[3] SongbirdFeeder_3 (BirdFeeder)
+  Connections: -> [5] Pond_5 (weight: 4) -> [6] FlowerBed_6 (weight: 5) -> [7] HerbGarden_7 (weight: 2) 
+[4] GardenPath_4 (Pathway)
+  Connections: -> [1] HiddenPath_1 (weight: 2) -> [6] FlowerBed_6 (weight: 1) 
+[5] Pond_5 (Pond)
+  Connections: -> [0] FlowerBed_0 (weight: 3) -> [3] SongbirdFeeder_3 (weight: 4) -> [7] HerbGarden_7 (weight: 1) 
+[6] FlowerBed_6 (FlowerBed)
+  Connections: -> [0] FlowerBed_0 (weight: 1) -> [3] SongbirdFeeder_3 (weight: 5) -> [4] GardenPath_4 (weight: 1) 
+[7] HerbGarden_7 (HerbGarden)
+  Connections: -> [3] SongbirdFeeder_3 (weight: 2) -> [5] Pond_5 (weight: 1) 
+
+GRAPH METRICS:
+Total nodes: 8
+Total edges: 10
+Average degree: 2.5
+Total weight: 50
+Average weight: 5
+========================================
+GARDEN LAYOUT (BFS Generation)
+Total rooms: 12
+Start: [0] VegetablePatch_0 (VegetablePatch)
+Goal: [11] RoseGarden_11 (RoseGarden)
+
+NODES AND CONNECTIONS:
+[0] VegetablePatch_0 (VegetablePatch)
+  Connections: -> [1] Bench_1 (weight: 2) -> [2] Bench_2 (weight: 5) -> [3] RoseGarden_3 (weight: 3) -> [5] RoseGarden_5 (weight: 1) -> [6] Bench_6 (weight: 3) -> [7] RoseGarden_7 (weight: 2) -> [8] Waterfall_8 (weight: 1) -> [9] HerbGarden_9 (weight: 3) -> [10] Sundial_10 (weight: 4) -> [11] RoseGarden_11 (weight: 2) 
+[1] Bench_1 (Bench)
+  Connections: -> [0] VegetablePatch_0 (weight: 2) -> [2] Bench_2 (weight: 1) -> [3] RoseGarden_3 (weight: 5) -> [6] Bench_6 (weight: 1) -> [7] RoseGarden_7 (weight: 1) -> [8] Waterfall_8 (weight: 5) -> [10] Sundial_10 (weight: 3) -> [11] RoseGarden_11 (weight: 2) 
+[2] Bench_2 (Bench)
+  Connections: -> [0] VegetablePatch_0 (weight: 5) -> [1] Bench_1 (weight: 1) -> [3] RoseGarden_3 (weight: 5) -> [5] RoseGarden_5 (weight: 5) -> [6] Bench_6 (weight: 1) -> [7] RoseGarden_7 (weight: 4) -> [8] Waterfall_8 (weight: 2) -> [9] HerbGarden_9 (weight: 1) -> [10] Sundial_10 (weight: 2) -> [11] RoseGarden_11 (weight: 3) 
+[3] RoseGarden_3 (RoseGarden)
+  Connections: -> [0] VegetablePatch_0 (weight: 3) -> [1] Bench_1 (weight: 5) -> [2] Bench_2 (weight: 5) -> [4] RoseGarden_4 (weight: 3) -> [6] Bench_6 (weight: 3) -> [7] RoseGarden_7 (weight: 1) -> [8] Waterfall_8 (weight: 5) -> [9] HerbGarden_9 (weight: 3) -> [10] Sundial_10 (weight: 2) -> [11] RoseGarden_11 (weight: 1) 
+[4] RoseGarden_4 (RoseGarden)
+  Connections: -> [3] RoseGarden_3 (weight: 3) -> [5] RoseGarden_5 (weight: 1) -> [6] Bench_6 (weight: 4) -> [9] HerbGarden_9 (weight: 1) -> [10] Sundial_10 (weight: 3) -> [11] RoseGarden_11 (weight: 2) 
+[5] RoseGarden_5 (RoseGarden)
+  Connections: -> [0] VegetablePatch_0 (weight: 1) -> [2] Bench_2 (weight: 5) -> [4] RoseGarden_4 (weight: 1) -> [6] Bench_6 (weight: 5) -> [11] RoseGarden_11 (weight: 1) 
+[6] Bench_6 (Bench)
+  Connections: -> [0] VegetablePatch_0 (weight: 3) -> [1] Bench_1 (weight: 1) -> [2] Bench_2 (weight: 1) -> [3] RoseGarden_3 (weight: 3) -> [4] RoseGarden_4 (weight: 4) -> [5] RoseGarden_5 (weight: 5) -> [7] RoseGarden_7 (weight: 2) -> [8] Waterfall_8 (weight: 2) -> [9] HerbGarden_9 (weight: 3) 
+[7] RoseGarden_7 (RoseGarden)
+  Connections: -> [0] VegetablePatch_0 (weight: 2) -> [1] Bench_1 (weight: 1) -> [2] Bench_2 (weight: 4) -> [3] RoseGarden_3 (weight: 1) -> [6] Bench_6 (weight: 2) -> [8] Waterfall_8 (weight: 2) -> [9] HerbGarden_9 (weight: 5) -> [10] Sundial_10 (weight: 2) -> [11] RoseGarden_11 (weight: 1) 
+[8] Waterfall_8 (Waterfall)
+  Connections: -> [0] VegetablePatch_0 (weight: 1) -> [1] Bench_1 (weight: 5) -> [2] Bench_2 (weight: 2) -> [3] RoseGarden_3 (weight: 5) -> [6] Bench_6 (weight: 2) -> [7] RoseGarden_7 (weight: 2) -> [10] Sundial_10 (weight: 3) 
+[9] HerbGarden_9 (HerbGarden)
+  Connections: -> [0] VegetablePatch_0 (weight: 3) -> [2] Bench_2 (weight: 1) -> [3] RoseGarden_3 (weight: 3) -> [4] RoseGarden_4 (weight: 1) -> [6] Bench_6 (weight: 3) -> [7] RoseGarden_7 (weight: 5) 
+[10] Sundial_10 (Sundial)
+  Connections: -> [0] VegetablePatch_0 (weight: 4) -> [1] Bench_1 (weight: 3) -> [2] Bench_2 (weight: 2) -> [3] RoseGarden_3 (weight: 2) -> [4] RoseGarden_4 (weight: 3) -> [7] RoseGarden_7 (weight: 2) -> [8] Waterfall_8 (weight: 3) -> [11] RoseGarden_11 (weight: 1) 
+[11] RoseGarden_11 (RoseGarden)
+  Connections: -> [0] VegetablePatch_0 (weight: 2) -> [1] Bench_1 (weight: 2) -> [2] Bench_2 (weight: 3) -> [3] RoseGarden_3 (weight: 1) -> [4] RoseGarden_4 (weight: 2) -> [5] RoseGarden_5 (weight: 1) -> [7] RoseGarden_7 (weight: 1) -> [10] Sundial_10 (weight: 1) 
+
+GRAPH METRICS:
+Total nodes: 12
+Total edges: 48
+Average degree: 8
+Total weight: 246
+Average weight: 5.125
+========================================
